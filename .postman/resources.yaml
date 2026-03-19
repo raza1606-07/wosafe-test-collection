@@ -1,0 +1,6 @@
+# Use this workspace to collaborate
+workspace:
+  id: 092f7765-dd3b-4e15-a940-8a937854b573
+localResources:
+  collections:
+    - ..\wosafe-v2.postman_collection.json

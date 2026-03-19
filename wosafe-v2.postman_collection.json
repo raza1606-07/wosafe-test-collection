@@ -1,0 +1,35 @@
+{
+  "info": {
+    "_postman_id": "1e190a16-300e-4fb7-8a29-d1df493762a9",
+    "name": "wosafe-v2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "14214864",
+    "_collection_link": "https://go.postman.co/collection/14214864-1e190a16-300e-4fb7-8a29-d1df493762a9?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Test",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"username\": \"raza\",\n    \"password\": \"Test@123\"\n}"
+        },
+        "url": {
+          "raw": "https://api.bidpoint.in/hello",
+          "protocol": "https",
+          "host": [
+            "api",
+            "bidpoint",
+            "in"
+          ],
+          "path": [
+            "hello"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
